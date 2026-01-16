@@ -1,0 +1,35 @@
+header {
+  height: 4rem;
+  font-size: 0.8rem;
+  & #avatar {
+  }
+}
+
+main {
+  & .container-fluid {
+    overflow: hidden;
+    & .carousel-inner {
+      width: 100vw;
+    }
+  }
+}
+
+.fa-brands {
+  font-size: 2rem;
+}
+
+.form-control-lg {
+  width: 300px;
+}
+
+.dropdown {
+  width: 200px;
+}
+
+.check {
+  font-size: 18px;
+}
+
+.edit {
+  font-size: 5rem !important;
+}
